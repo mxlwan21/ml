@@ -1,0 +1,223 @@
+{
+  "spider": "",
+  "sites": [
+    {
+      "key": "note_01",
+      "name": "频道01",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/mxlwan21/my-notes/main/notes/note_01.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "note_02",
+      "name": "频道02",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/mxlwan21/my-notes/main/notes/note_02.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "note_03",
+      "name": "频道03",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/mxlwan21/my-notes/main/notes/note_03.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "note_04",
+      "name": "频道04",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/mxlwan21/my-notes/main/notes/note_04.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "note_05",
+      "name": "频道05",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/mxlwan21/my-notes/main/notes/note_05.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "note_06",
+      "name": "频道06",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/mxlwan21/my-notes/main/notes/note_06.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "note_07",
+      "name": "频道07",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/mxlwan21/my-notes/main/notes/note_07.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "note_08",
+      "name": "频道08",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/mxlwan21/my-notes/main/notes/note_08.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "note_09",
+      "name": "频道09",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/mxlwan21/my-notes/main/notes/note_09.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "note_10",
+      "name": "频道10",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/mxlwan21/my-notes/main/notes/note_10.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "note_11",
+      "name": "频道11",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/mxlwan21/my-notes/main/notes/note_11.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "note_12",
+      "name": "频道12",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/mxlwan21/my-notes/main/notes/note_12.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "note_13",
+      "name": "频道13",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/mxlwan21/my-notes/main/notes/note_13.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "note_14",
+      "name": "频道14",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/mxlwan21/my-notes/main/notes/note_14.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "note_15",
+      "name": "频道15",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/mxlwan21/my-notes/main/notes/note_15.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "note_16",
+      "name": "频道16",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/mxlwan21/my-notes/main/notes/note_16.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "note_17",
+      "name": "频道17",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/mxlwan21/my-notes/main/notes/note_17.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "note_18",
+      "name": "频道18",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/mxlwan21/my-notes/main/notes/note_18.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "note_19",
+      "name": "频道19",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/mxlwan21/my-notes/main/notes/note_19.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "note_20",
+      "name": "频道20",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/mxlwan21/my-notes/main/notes/note_20.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "note_21",
+      "name": "频道21",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/mxlwan21/my-notes/main/notes/note_21.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "note_22",
+      "name": "频道22",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/mxlwan21/my-notes/main/notes/note_22.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "note_23",
+      "name": "频道23",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/mxlwan21/my-notes/main/notes/note_23.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "note_24",
+      "name": "频道24",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/mxlwan21/my-notes/main/notes/note_24.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    }
+  ],
+  "parses": [],
+  "flags": []
+}
